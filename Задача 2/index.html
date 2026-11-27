@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Калькулятор стоимости доставки</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="index.js" defer></script>
+</head>
+<body>
+  <main class="container">
+    <h1>Калькулятор стоимости доставки</h1>
+    <form class="delivery-form" novalidate>
+      <div class="field">
+        <label class="field-label">
+          <span class="field-caption">Название товара:</span>
+          <input class="product-name" name="productName" type="text" required>
+        </label>
+      </div>
+      <div class="field">
+        <label class="field-label">
+          <span class="field-caption">Вес товара (кг):</span>
+          <input class="weight" name="weight" type="number" step="any" required>
+        </label>
+      </div>
+      <div class="field">
+        <label class="field-label">
+          <span class="field-caption">Расстояние доставки (км):</span>
+          <input class="distance" name="distance" type="number" step="any" required>
+        </label>
+      </div>
+      <button type="submit">Добавить товар</button>
+    </form>
+    <p class="delivery-error error" role="alert"></p>
+    <div class="table-wrapper">
+      <table class="product-table">
+        <thead>
+          <tr>
+            <th scope="col">Название товара</th>
+            <th scope="col">Вес (кг)</th>
+            <th scope="col">Расстояние (км)</th>
+            <th scope="col">Стоимость доставки</th>
+          </tr>
+        </thead>
+        <tbody class="product-list"></tbody>
+      </table>
+    </div>
+  </main>
+</body>
+</html>

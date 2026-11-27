@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Оформление банковской карты</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="index.js" defer></script>
+</head>
+<body>
+  <main class="container">
+    <h1>Оформление банковской карты</h1>
+    <div class="field">
+      <label class="field-label">
+        <span class="field-caption">Текст на карте:</span>
+        <input class="card-text" type="text" placeholder="Введите текст">
+      </label>
+    </div>
+    <div class="field">
+      <label class="field-label">
+        <span class="field-caption">Цвет карты:</span>
+        <select class="card-color">
+          <option value="#b93832">Красный</option>
+          <option value="#3056a6">Синий</option>
+          <option value="#287542">Зелёный</option>
+        </select>
+      </label>
+    </div>
+    <p class="card" aria-live="polite">Текст на карте</p>
+  </main>
+</body>
+</html>
